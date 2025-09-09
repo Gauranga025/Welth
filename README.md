@@ -63,10 +63,9 @@ The platform offers real-time, secure interactions with a modern, intuitive user
 
 ## 📄 Author Information
 
-**Gauranga Pradhan**  
+**Sarthak Debata**  
 GitHub: [https://github.com/Gauranga025](https://github.com/Gauranga025)  
 Email: debatasarthak1@gmail.com  
-LinkedIn: [https://www.linkedin.com/in/sarthak-debata-0a84912a4/](https://www.linkedin.com/in/sarthak-debata-0a84912a4/)
 
 ---
 
