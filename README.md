@@ -69,26 +69,6 @@ Email: debatasarthak1@gmail.com
 
 ---
 
-## 🌟 Achievements
-
-- Engineered full-stack applications with features such as RBAC, secure authentication, and interactive dashboards.
-- Successfully tested by 10+ users handling over 100 transactions.
-- Developed secure real-time applications handling form validations, data persistence, and API integrations.
-
----
-
-## 📚 Acknowledgements
-
-This project demonstrates hands-on expertise in full-stack web development, focusing on scalability, security, and user experience.  
-Built following industry best practices and agile development methodologies.
-
----
-
-## 📧 Contact
-
-For inquiries or further information, feel free to reach out via email:  
-✉️ debatasarthak1@gmail.com
-
 ## 📂 Detailed Project Structure
 Welth/
 ├── .next/ # Next.js build output
