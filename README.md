@@ -69,30 +69,4 @@ Email: debatasarthak1@gmail.com
 
 ---
 
-## 📂 Detailed Project Structure
-Welth/
-├── .next/ # Next.js build output
-├── actions/ # Business logic and API actions
-├── app/ # Application routes and pages
-├── components/ # Reusable React components
-├── data/ # Static data files (e.g., categories.js, landing.js)
-│ ├── categories.js
-│ └── landing.js
-├── emails/ # Email templates and services
-├── hooks/ # Custom React hooks
-├── lib/ # Helper functions and utilities
-├── node_modules/ # Installed npm packages
-├── prisma/ # Database schema and migrations (Prisma ORM)
-├── public/ # Static assets like images, fonts, etc.
-├── .env # Environment variables configuration
-├── .eslintrc.json # ESLint configuration
-├── .gitignore # Files and folders ignored by Git
-├── components.json # Component metadata (if applicable)
-├── jsconfig.json # JavaScript project configuration
-├── middleware.js # Custom middleware functions
-├── next.config.mjs # Next.js configuration file
-├── package-lock.json # Auto-generated dependency lock file
-├── package.json # Project metadata and dependencies
-├── postcss.config.mjs # PostCSS configuration
-├── README.md # Project documentation
-└── tailwind.config.js # Tailwind CSS configuration
+
